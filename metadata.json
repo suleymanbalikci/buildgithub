@@ -1,0 +1,6 @@
+{
+  "name": "DersTahta — Akıllı Tahta Ders Panosu",
+  "description": "Sınıfa girildiğinde akıllı tahtada ders özetini, tarihi, derinlemesine kalan süreyi ve günün özlü sözünü gösteren, tek dosya HTML çıktısı üretebilen sınıf panosu uygulaması.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
